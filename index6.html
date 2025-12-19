@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Task 6: Dashboard Structure</title>
+</head>
+<body>
+
+    <header>
+        <div class="logo">Admin Dashboard</div>
+        <form role="search">
+            <label for="search">Search:</label>
+            <input type="search" id="search" name="q" placeholder="Search data...">
+            <button type="submit">Go</button>
+        </form>
+    </header>
+
+    <div style="display: flex;"> <nav>
+            <h3>Menu</h3>
+            <ul>
+                <li><strong>Reports</strong></li>
+                <li><a href="#">Sales</a></li>
+                <li><a href="#">Traffic</a></li>
+            </ul>
+            <ul>
+                <li><strong>Settings</strong></li>
+                <li><a href="#">Profile</a></li>
+                <li><a href="#">Security</a></li>
+            </ul>
+        </nav>
+
+        <main>
+            
+            <h1>Dashboard Overview</h1>
+
+            <section>
+                <h2>Key Metrics</h2>
+                
+                <article>
+                    <h3>Total Users</h3>
+                    <p>1,250</p>
+                </article>
+
+                <article>
+                    <h3>Revenue</h3>
+                    <p>$5,000</p>
+                </article>
+
+                <article>
+                    <h3>New Orders</h3>
+                    <p>120</p>
+                </article>
+            </section>
+
+            <section>
+                <h2>Latest Transactions</h2>
+                <table border="1">
+                    <thead>
+                        <tr>
+                            <th>ID</th>
+                            <th>User</th>
+                            <th>Amount</th>
+                            <th>Status</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>#101</td>
+                            <td>Ali</td>
+                            <td>$50</td>
+                            <td>Completed</td>
+                        </tr>
+                        <tr>
+                            <td>#102</td>
+                            <td>Mona</td>
+                            <td>$120</td>
+                            <td>Pending</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </section>
+
+        </main>
+
+        <aside>
+            <h3>Notifications</h3>
+            <ul>
+                <li>New comment on post.</li>
+                <li>Server update completed.</li>
+                <li>3 new orders received.</li>
+            </ul>
+        </aside>
+
+    </div>
+
+    <footer>
+        <p>Dashboard Footer Info</p>
+    </footer>
+
+</body>
+</html>
